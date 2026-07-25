@@ -1,0 +1,6 @@
+Collecting asyncpg==0.30.0
+  Downloading asyncpg-0.30.0-cp313-cp313-win_amd64.whl.metadata (5.2 kB)
+Downloading asyncpg-0.30.0-cp313-cp313-win_amd64.whl (621 kB)
+   ---------------------------------------- 621.6/621.6 kB 18.5 MB/s  0:00:00
+Installing collected packages: asyncpg
+Successfully installed asyncpg-0.30.0
